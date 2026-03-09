@@ -110,7 +110,7 @@ public class StudentController {
 	    Student s = service.findStudentById(id);
 
 	    return ResponseEntity.ok()
-	            .header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=\"assignment\"")
+	            .header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=\"")
 	            .header(HttpHeaders.CONTENT_TYPE, s.getAssignmentFileType())
 	            .body(s.getAssignmentFile());
 	}
